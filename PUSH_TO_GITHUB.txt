@@ -1,0 +1,9 @@
+1. Create an EMPTY public repo named "rag-hybrid-rerank" on github.com (no README, no .gitignore).
+2. Then in this folder run:
+
+git init
+git add .
+git commit -m "Initial commit: rag-hybrid-rerank"
+git branch -M main
+git remote add origin https://github.com/<YOUR_USERNAME>/rag-hybrid-rerank.git
+git push -u origin main

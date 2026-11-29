@@ -1,0 +1,12 @@
+[
+  {"question": "Which Ubuntu version does ROS 2 Jazzy target and until when is it supported?", "expected_source": "01_ros2_overview.md"},
+  {"question": "How do I print the messages arriving on a topic from the terminal?", "expected_source": "02_nodes_and_topics.md"},
+  {"question": "When should I use an action instead of a service?", "expected_source": "03_services_and_actions.md"},
+  {"question": "How can I set a launch argument like use_sim_time from the command line?", "expected_source": "04_parameters_and_launch.md"},
+  {"question": "Why does my best effort publisher not deliver to a reliable subscriber?", "expected_source": "05_quality_of_service.md"},
+  {"question": "What is the standard transform chain between map, odom and base_link?", "expected_source": "06_tf2_transforms.md"},
+  {"question": "What does the symlink-install option of colcon do?", "expected_source": "07_colcon_and_packages.md"},
+  {"question": "What are the states of a lifecycle node?", "expected_source": "08_lifecycle_and_executors.md"},
+  {"question": "How do I stop two students on the same network from seeing each other's nodes?", "expected_source": "09_tools_rosbag_domain.md"},
+  {"question": "How do I record only the scan and odom topics to a bag?", "expected_source": "09_tools_rosbag_domain.md"}
+]
